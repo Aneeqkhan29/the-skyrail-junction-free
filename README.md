@@ -39,6 +39,14 @@ Download `The-Skyrail-Junction-other-tabletops` from the [latest release](https:
 
 On [Patreon](https://www.patreon.com/novascripts) the platform turns. It can face the last train, the broken carriage or a narrow catwalk, but only one at a time, and the storm is getting closer. One panel previews, applies and undoes each turn, and it will not turn while somebody stands on a bridge.
 
+## Video
+
+Recorded in Foundry VTT, with music, captions, a departure board and a storm meter added. It shows the member edition. The free module has the Rescue map and its scenario.
+
+**The Last Train Out:** five passengers and one turning platform (1:52)
+
+https://github.com/user-attachments/assets/c2a65e6d-662a-4086-97d0-478aee266e1a
+
 ## Use
 
 You may use and change these files for your own games, including showing them to your players and on streams. Please do not resell them or upload them again somewhere else. Details: [Terms.md](Terms.md).
