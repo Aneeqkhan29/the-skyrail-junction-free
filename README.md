@@ -9,7 +9,7 @@ A free map of a railway station above the clouds, and a complete rescue for one 
 1. In Foundry, open Add-on Modules and click Install Module.
 2. Paste this manifest URL and click Install:
 
-   `https://github.com/Aneeqkhan29/the-skyrail-junction-free/releases/latest/download/module.json`
+   `https://github.com/NovaScriptsVTT/the-skyrail-junction-free/releases/latest/download/module.json`
 3. Open your world and enable **The Skyrail Junction (Free)** under Manage Modules.
 4. Open the Scenes tab and click **Add The Skyrail Junction**.
 
@@ -33,7 +33,7 @@ What a player sees:
 
 ## Other tabletops
 
-Download `The-Skyrail-Junction-other-tabletops` from the [latest release](https://github.com/Aneeqkhan29/the-skyrail-junction-free/releases/latest). It has the map with and without a grid (4096 × 2688 pixels), the guide as a PDF, and a Foundry scene file for setting it up by hand.
+Download `The-Skyrail-Junction-other-tabletops` from the [latest release](https://github.com/NovaScriptsVTT/the-skyrail-junction-free/releases/latest). It has the map with and without a grid (4096 × 2688 pixels), the guide as a PDF, and a Foundry scene file for setting it up by hand.
 
 ## The member edition
 
